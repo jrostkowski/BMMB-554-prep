@@ -1,4 +1,4 @@
-# Week 6: How do two S. aureus isolates differ?
+# Week 3: How do two S. aureus isolates differ?
 
 The mutant strain differs from the wildtype at 14 spots: 9 single-letter swaps (SNPs), 4 deletions, and 1 spot where two letters changed together (MNP). Most probably don't matter. A synonymous change like `p.Gly13Gly` in *yycJ* swaps a DNA letter, but the protein comes out the same. A missense change like `p.Lys3Met` in *spa* swaps one amino acid for another, which may or may not affect how the protein works.
 
